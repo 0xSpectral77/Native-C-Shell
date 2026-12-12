@@ -10,7 +10,6 @@
   <img src="https://img.shields.io/badge/Plataforma-Linux-181717?style=for-the-badge&logo=linux" />
   <img src="https://img.shields.io/badge/Estado-En_desarrollo-D4A017?style=for-the-badge" />
 </p>
-<hr>
 <h2 id="espanol" align="center">🇪🇸 Español</h2>
 
 <h3>📖 Sobre el proyecto</h3>
