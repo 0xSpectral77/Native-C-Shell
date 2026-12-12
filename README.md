@@ -1,4 +1,4 @@
-<h1 align="center">🐚Native-C-Shell</h1>
+<h1 align="center">Native-C-Shell</h1>
 
 <p align="center">
   <img width="350" alt="SpectralShell" src="https://github.com/user-attachments/assets/2880122d-3593-4a0f-84c1-5c96d4677de2" />
